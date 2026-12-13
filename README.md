@@ -18,26 +18,18 @@ Para aplicar este tema a GDM, ejecuta `./install.sh --login`. Cada cuenta conser
 
 Parte de un Arch ya instalado y arrancado con conexión a Internet, controladores gráficos compatibles y una cuenta normal. Entra con esa cuenta, incluso si solo tienes una consola TTY. Necesitas permisos de sudo o conocer la contraseña de root.
 
-Si recibiste el archivo comprimido, guárdalo en tu directorio personal y ejecuta estos comandos desde ahí.
+Puedes descargar el proyecto sin cuenta de GitHub, GitHub CLI ni token. Desde tu cuenta normal, ejecuta lo siguiente.
 
 ```bash
-tar -xzf randy-desktop.tar.gz
+sudo pacman -Syu --needed git
+git clone https://github.com/Maxdesigna7x/randy-desktop.git
 cd randy-desktop
 ./install.sh
 ```
 
-Para clonar la copia privada desde otra PC con sudo, usa GitHub CLI con una cuenta que tenga acceso.
+Si no tienes sudo, sustituye el primer comando por `su -c 'pacman -Syu --needed git'`. Si prefieres revisar los paquetes antes de instalar, ejecuta `./install.sh --dry-run` desde la carpeta del proyecto.
 
-```bash
-sudo pacman -Syu --needed git github-cli
-gh auth login --hostname github.com --git-protocol https --web
-gh auth setup-git
-gh repo clone Maxdesigna7x/randy-desktop
-cd randy-desktop
-./install.sh
-```
-
-Si no tienes sudo, usa `su -c 'pacman -Syu --needed git github-cli'` para el primer paso. Ejecuta los demás comandos con tu cuenta normal.
+También puedes [descargar el archivo comprimido](https://github.com/Maxdesigna7x/randy-desktop/archive/refs/heads/main.tar.gz) sin instalar Git. Desde la carpeta de descarga ejecuta `tar -xzf randy-desktop-main.tar.gz`, entra en `randy-desktop-main` y ejecuta `./install.sh`.
 
 Revisa la transacción de pacman y reinicia al terminar. Si ya usabas otro gestor de acceso, selecciona GNOME al entrar. El instalador conserva ese gestor. Los atajos Super+E y Ctrl+Alt+T abren Archivos y Ptyxis.
 
@@ -70,7 +62,7 @@ Reinicia la sesión. La restauración reemplaza los archivos y preferencias gest
 - Se usan favoritos de GNOME en lugar de accesos personales de Chrome y programas de trabajo. No se incluyen sesiones, documentos, credenciales, datos de red ni perfiles de monitor.
 - Resource Sidebar e Icon Motion son las extensiones locales. La telemetría depende del hardware. Con `--cpu` se instala un auxiliar en /usr/local/libexec y una política de polkit que exige autenticación administrativa. Instalarlo no cambia las frecuencias. El control necesita CPUFreq.
 - Se conserva el código de [ArcMenu](https://gitlab.com/arcmenu/ArcMenu) 74 y [Dash to Panel](https://github.com/home-sweet-gnome/dash-to-panel) 74 con adaptaciones locales del menú, búsqueda y favoritos compactos. También se incluyen [Vitals](https://github.com/corecoding/Vitals) 86, [AppIndicator](https://github.com/ubuntu/gnome-shell-extension-appindicator) 66, [DING](https://gitlab.com/rastersoft/desktop-icons-ng) 105 y [User Themes](https://gitlab.gnome.org/GNOME/gnome-shell-extensions) 78. Los metadatos y avisos originales se conservan en cada carpeta.
-- Antes de publicar la colección, revisa los permisos de redistribución de los fondos, el símbolo del menú y los recursos de terceros. El repositorio está preparado para uso privado.
+- Los componentes de terceros conservan sus propias licencias. Antes de redistribuir los fondos y el símbolo del menú, verifica los permisos de sus autores.
 
 ## Verificación
 
