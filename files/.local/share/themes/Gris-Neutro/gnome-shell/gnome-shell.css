@@ -1,0 +1,71 @@
+.popup-menu-content, .candidate-popup-content, .quick-settings, .quick-toggle-menu,
+.modal-dialog, .osd-window, .notification-banner, .message, .switcher-list,
+.dash-background, .background-apps, .datemenu-today-button, .calendar, .world-clocks-button,
+.events-button, .weather-button { background-color: #292929; border-color: #404040; }
+.quick-toggle, .quick-menu-toggle .quick-toggle, .quick-menu-toggle .quick-toggle-arrow,
+.quick-settings .icon-button, .quick-settings .button { background-color: #404040; }
+.quick-toggle:hover, .quick-menu-toggle .quick-toggle:hover, .quick-menu-toggle .quick-toggle-arrow:hover,
+.quick-settings .icon-button:hover, .quick-settings .button:hover { background-color: #505050; }
+.quick-toggle:checked, .quick-menu-toggle .quick-toggle:checked, .quick-menu-toggle .quick-toggle-arrow:checked,
+.quick-menu-toggle:checked .quick-toggle-arrow, .quick-settings .button:checked, .calendar .calendar-today {
+ background-color: -st-accent-color; color: -st-accent-fg-color; }
+.quick-toggle:checked:hover, .quick-menu-toggle .quick-toggle:checked:hover,
+.quick-menu-toggle:checked .quick-toggle-arrow:hover { background-color: st-lighten(-st-accent-color, 5%); }
+.slider { -barlevel-active-background-color: -st-accent-color; }
+
+/* Inicio de ArcMenu en Dash to Panel */
+#panel .panel-button.arcmenu-panel-menu {
+  border: 0 solid transparent;
+  border-radius: 0;
+}
+#panel .panel-button.arcmenu-panel-menu:focus,
+#panel .panel-button.arcmenu-panel-menu:hover {
+  box-shadow: none;
+  background-color: rgba(238, 238, 236, 0.1);
+}
+#panel .panel-button.arcmenu-panel-menu:active,
+#panel .panel-button.arcmenu-panel-menu:checked,
+#panel .panel-button.arcmenu-panel-menu:active:hover,
+#panel .panel-button.arcmenu-panel-menu:checked:hover {
+  box-shadow: none;
+  background-color: transparent;
+  transition-duration: 0ms;
+}
+
+/* Mantener el fondo habitual al reordenar las aplicaciones ancladas. */
+#dashtopanelScrollview .overview-tile .dtp-container.favorite {
+  background-color: transparent;
+}
+#dashtopanelScrollview .overview-tile:hover .dtp-container.favorite,
+#dashtopanelScrollview .overview-tile:focus .dtp-container.favorite {
+  background-color: rgba(238, 238, 236, 0.1);
+}
+#dashtopanelScrollview .overview-tile:active .dtp-container.favorite {
+  background-color: rgba(238, 238, 236, 0.18);
+}
+
+/* Cuadrícula de Inicio */
+.arcmenu-menu .popup-menu-item.ArcMenuIconGrid {
+  margin: 5px 3px;
+  padding: 8px 5px 10px;
+  spacing: 3px;
+  border: 0;
+  border-radius: 8px;
+  font-size: 14px;
+  color: #fafafa;
+}
+.arcmenu-menu .ArcMenuIconGrid > StLabel {
+  height: 36px;
+  text-align: center;
+}
+.arcmenu-menu #ArcMenuSearchEntry {
+  background-color: #1c1c1c;
+  border: 1px solid #545454;
+  border-radius: 8px;
+  padding: 7px 12px;
+  font-size: 14px;
+}
+.arcmenu-menu #ArcMenuSearchEntry:focus {
+  border-color: #888;
+  box-shadow: none;
+}

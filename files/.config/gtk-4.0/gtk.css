@@ -1,0 +1,20 @@
+/* Gris neutro para GTK 4 y libadwaita */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --window-bg-color: #222222;
+    --window-fg-color: #fafafa;
+    --view-bg-color: #1d1d1d;
+    --view-fg-color: #fafafa;
+    --headerbar-bg-color: #292929;
+    --headerbar-backdrop-color: #252525;
+    --sidebar-bg-color: #292929;
+    --sidebar-backdrop-color: #272727;
+    --secondary-sidebar-bg-color: #262626;
+    --secondary-sidebar-backdrop-color: #242424;
+    --card-bg-color: #333333;
+    --dialog-bg-color: #292929;
+    --popover-bg-color: #292929;
+    --thumbnail-bg-color: #333333;
+    --shade-color: rgba(0,0,0,0.35);
+  }
+}

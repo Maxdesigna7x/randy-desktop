@@ -1,0 +1,7 @@
+{
+ "uuid":"icon-motion@randy.local",
+ "name":"Animación de iconos",
+ "description":"Movimiento lateral al pasar el cursor y toque breve al activar aplicaciones, minimizar ventanas y abrir Inicio en Dash to Panel y ArcMenu.",
+ "shell-version":["51"],
+ "version":2
+}
