@@ -14,7 +14,18 @@ cd randy-desktop
 ./install.sh
 ```
 
-Si tienes acceso al repositorio, instala Git con `sudo pacman -Syu --needed git`, clona su URL y ejecuta `./install.sh` desde la carpeta. Si no tienes sudo, puedes instalar Git con `su -c 'pacman -Syu --needed git'`. Para repositorios privados necesitas autenticarte en GitHub.
+Para clonar la copia privada desde otra PC con sudo, usa GitHub CLI con una cuenta que tenga acceso.
+
+```bash
+sudo pacman -Syu --needed git github-cli
+gh auth login --hostname github.com --git-protocol https --web
+gh auth setup-git
+gh repo clone Maxdesigna7x/randy-desktop
+cd randy-desktop
+./install.sh
+```
+
+Si no tienes sudo, usa `su -c 'pacman -Syu --needed git github-cli'` para el primer paso. Ejecuta los demás comandos con tu cuenta normal.
 
 Revisa la transacción de pacman y reinicia al terminar. Si ya usabas otro gestor de acceso, selecciona GNOME al entrar. El instalador conserva ese gestor. Los atajos Super+E y Ctrl+Alt+T abren Archivos y Ptyxis.
 
