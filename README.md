@@ -2,6 +2,18 @@
 
 Escritorio para **Arch Linux x86_64 con GNOME 51**. Incluye el tema Gris Neutro, iconos Papirus Dark, panel centrado, menú de inicio, animaciones, fondo 4K y una barra lateral de recursos.
 
+## Vista previa
+
+![Escritorio con ArcMenu abierto, barra de tareas centrada y monitor de recursos a la derecha](previews/escritorio.png)
+
+La captura muestra el escritorio de Randy. El instalador configura favoritos de GNOME y deja fuera las aplicaciones personales.
+
+### Inicio de sesión
+
+![Pantalla de inicio de sesión de GDM con el tema Gris Neutro](previews/inicio-de-sesion.png)
+
+Para aplicar este tema a GDM, ejecuta `./install.sh --login`. Cada cuenta conserva su nombre y su avatar.
+
 ## Instalar desde Arch mínimo
 
 Parte de un Arch ya instalado y arrancado con conexión a Internet, controladores gráficos compatibles y una cuenta normal. Entra con esa cuenta, incluso si solo tienes una consola TTY. Necesitas permisos de sudo o conocer la contraseña de root.
