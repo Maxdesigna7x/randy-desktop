@@ -1,0 +1,7 @@
+{
+  "uuid": "arc-uninstall@randy.local",
+  "name": "Desinstalar desde Inicio",
+  "description": "Desinstala paquetes y aplicaciones locales desde ArcMenu. Integra los gestores de Chrome y Wine.",
+  "shell-version": ["51"],
+  "version": 2
+}

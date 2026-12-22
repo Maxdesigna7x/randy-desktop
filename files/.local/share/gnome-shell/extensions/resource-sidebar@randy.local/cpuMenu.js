@@ -13,8 +13,8 @@ export class CpuMenu {
     constructor(path) {
         this._cancellable = new Gio.Cancellable();
         this.button = new St.Button({
-            style_class: 'rs-cpu-button', can_focus: true, x_expand: true, y_expand: true,
-            x_align: Clutter.ActorAlign.END, y_align: Clutter.ActorAlign.END,
+            style_class: 'rs-cpu-button', can_focus: true,
+            x_align: Clutter.ActorAlign.START, y_align: Clutter.ActorAlign.CENTER,
             accessible_name: 'Límite de frecuencia de CPU',
             child: new St.Icon({gicon: Gio.icon_new_for_string(`${path}/icons/cpu-limit.svg`), icon_size: 16}),
         });

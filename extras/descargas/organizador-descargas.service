@@ -1,0 +1,7 @@
+[Unit]
+Description=Organizar la carpeta Descargas
+ConditionPathIsDirectory=%h/Descargas
+
+[Service]
+Type=oneshot
+ExecStart=%h/.local/bin/organizador.sh

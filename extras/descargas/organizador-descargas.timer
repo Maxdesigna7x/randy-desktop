@@ -1,0 +1,11 @@
+[Unit]
+Description=Organizar Descargas al arrancar y cada hora
+
+[Timer]
+OnStartupSec=1min
+OnCalendar=hourly
+Persistent=true
+AccuracySec=1s
+
+[Install]
+WantedBy=timers.target

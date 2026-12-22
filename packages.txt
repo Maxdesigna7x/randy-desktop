@@ -33,6 +33,8 @@ gjs
 dconf
 python
 python-gobject
+libadwaita
+gcc
 libgtop
 lm_sensors
 polkit

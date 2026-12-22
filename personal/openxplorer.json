@@ -1,0 +1,28 @@
+{
+  "appearanceOptions": {
+    "iconGap": 10,
+    "iconPadding": 12,
+    "cornerRadius": 15,
+    "blueSelection": true,
+    "light": {},
+    "dark": {},
+    "fileIcons": {
+      "theme": "desktop",
+      "folderColor": 16763714,
+      "detailFolderColor": 16763714
+    }
+  },
+  "theme": "system",
+  "view": "details",
+  "details": false,
+  "showHidden": false,
+  "contextMenu": "win11",
+  "textSize": 110,
+  "animateViewZoom": false,
+  "animateWindowResize": false,
+  "viewZoomMs": 100,
+  "progressDetails": true,
+  "desktopFont": true,
+  "startupFolder": "ox:pc",
+  "showExtensions": true
+}

@@ -1,0 +1,28 @@
+{
+  "inicio": [
+    "io.winspace.Development.desktop",
+    "google-chrome.desktop",
+    "chatgpt.desktop",
+    "chrome-kippjfofjhjlffjecoapiogbkgbpmgej-Default.desktop",
+    "chrome-hnpfjngllnobngcgfapefoaidbinmjnm-Default.desktop",
+    "chrome-lodlkdfmihgonocnmddehnfgiljnadcf-Default.desktop",
+    "chrome-gdfaincndogidkdcdkhapmbffkckdkhn-Default.desktop",
+    "xdm-app.desktop",
+    "ai.storyteller.photocraft.desktop",
+    "ai.storyteller.wordcraft.desktop",
+    "ai.storyteller.deckcraft.desktop",
+    "org.gnome.Settings.desktop"
+  ],
+  "panel": [
+    "io.winspace.Development.desktop",
+    "google-chrome.desktop",
+    "chrome-hnpfjngllnobngcgfapefoaidbinmjnm-Default.desktop",
+    "chrome-kippjfofjhjlffjecoapiogbkgbpmgej-Default.desktop",
+    "chrome-lodlkdfmihgonocnmddehnfgiljnadcf-Default.desktop",
+    "chatgpt.desktop",
+    "codex-cuenta-2.desktop",
+    "antigravity.desktop",
+    "term.desktop",
+    "mission-center-randy-lite.desktop"
+  ]
+}

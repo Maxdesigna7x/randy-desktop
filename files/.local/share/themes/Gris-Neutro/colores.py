@@ -11,6 +11,7 @@ for orig,new in colors.items():
 dest=Path(sys.argv[1])
 dest.mkdir(parents=True,exist_ok=True)
 if sys.argv[2]=='gdm':
+ css=css.replace('-st-accent-color','#636363').replace('-st-accent-fg-color','#ffffff')
  css+='''\n#lockDialogGroup {
  background-color: #101010;
  background-image: url("/usr/local/share/gnome-gris/fondo.png");

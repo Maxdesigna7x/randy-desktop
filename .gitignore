@@ -4,3 +4,4 @@ gschemas.compiled
 *.bak
 *~
 .env
+/monitor/target/
